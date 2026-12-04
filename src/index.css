@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "JetBrains Mono", "Plus Jakarta Sans", monospace;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Chronos-44 Void & Volt Architectural Palette */
+  --color-void: #04060A;
+  --color-lead: #080C12;
+  --color-canvas: #04060A;
+  --color-panel: #080C12;
+  --color-surface: #0E141E;
+  --color-elevated: #151E2C;
+  --color-line: #1B2432;
+  --color-ink: #E6ECF2;
+  --color-mist: #E6ECF2;
+  --color-muted: #6B7785;
+  --color-steel: #6B7785;
+  --color-subtle: #4A5565;
+  --color-volt: #00FFD5;
+  --color-amber: #00FFD5;
+  --color-emerald: #10B981;
+  --color-crimson: #FF3B5C;
+  --color-cyan: #38BDF8;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans antialiased selection:bg-volt selection:text-void overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .chronos-grid-bg {
+    background-image:
+      linear-gradient(rgba(230, 236, 242, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(230, 236, 242, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .glow-volt {
+    filter: drop-shadow(0 0 8px rgba(0, 255, 213, 0.45));
+  }
+
+  .vertical-rl {
+    writing-mode: vertical-rl;
+  }
+
+  /* Razor-sharp Chronos dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #04060A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1B2432;
+    border-radius: 0px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00FFD5;
+  }
+}

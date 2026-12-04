@@ -1,0 +1,6 @@
+{
+  "name": "KNOCKS STUDIO — Movie & Media Production Suite",
+  "description": "Self-contained movie and media production studio with multi-track frame-accurate timeline, VFX compositing, multi-channel sound design, background render queues, and extensible plugin architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
